@@ -7,4 +7,7 @@ On 12/3/2026, I took down the original RealSynth due to possible AI usage from o
 Realsynth is a project that aims to be a versatile vocal synthesizer, supporting many different methods of singing. I had the idea when I was too busy listening to some VOCALOID music, then I realized that human throats kinda are just waves, and waves can be represented by a combination of simple waves, then you can use parameters to make it. So that's what this is essentially.
 
 
-Rebuild should be done by January 3rd at the current rate of development.
+The rebuild should be done by January 3rd at the current rate of development.
+
+## Updates
+Updates will be happening on a weekly basis at 6:00 PM on Thursdays, with larger updates happening occasionally. If an update week is missed, that means that either a feature is taking too long to implement, and will be pushed over to the next week, or I have decided that the project is at it's best and does not require any more updates
