@@ -6,7 +6,7 @@ On 12/3/2026, I took down the original RealSynth due to possible AI usage from o
 Realsynth is a project that aims to be a versatile vocal synthesizer, supporting many different methods of singing. I had the idea when I was too busy listening to some VOCALOID music, then I realized that human throats kinda are just waves, and waves can be represented by a combination of simple waves, then you can use parameters to make it. So that's what this is essentially.
 
 >[!NOTE]
->The rebuild should be done by January 1st at the current rate of development.
+>The rebuild should be done by January 17th at the current rate of development. Mostly due to me discovering QtDesigner and stuff.
 >
 >The rebuild has fixes several issues with the version before, including, but not limited to:
 >- Multiple Singer Support
@@ -21,7 +21,7 @@ Realsynth is a project that aims to be a versatile vocal synthesizer, supporting
 ## Launch Features
 - Multiple Singer Support
 - Additive Synthesis
-- Fixed Pitch
+- Fixed Pitch Shifting
 - More Responsive UI
 - Fixed Saving
 - Two Launch Voicebanks
@@ -29,6 +29,7 @@ Realsynth is a project that aims to be a versatile vocal synthesizer, supporting
 <strong>
 The update cycle goes as follows:
 X.Y.Z
+  
 - X is yearly update
 - Y is monthly update
 - Z is weekly update.</strong>
