@@ -35,4 +35,4 @@ X.Y.Z
 - Z is weekly update.</strong>
 
 ## Updates
-Updates will be happening on a weekly basis at 6:00 PM on Thursdays, with larger updates happening occasionally. If an update week is missed, that means that either a feature is taking too long to implement, and will be pushed over to the next week, or I have decided that the project is at it's best and does not require any more updates
+Updates will be happening on a weekly basis at 6:00 PM on Thursdays, with larger updates happening occasionally. If an update week is missed, that means that either a feature is taking too long to implement, and will be pushed over to the next week, or I have decided that the project is at it's best and does not require any more updates. (that won't be for a while.)
