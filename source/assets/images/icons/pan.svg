@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1">
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:1.00157"
+       id="path2"
+       d="m 15.87156,5.5085335 -6.1500404,0 -6.1500408,0 L 6.6464991,0.18244215 9.7215195,-5.1436493 12.79654,0.18244199 Z"
+       transform="translate(6.4285212,5.3333333)" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:1.00157"
+       id="path2-2"
+       d="m 15.87156,5.5085335 -6.1500404,0 -6.1500408,0 L 6.6464991,0.18244215 9.7215195,-5.1436493 12.79654,0.18244199 Z"
+       transform="rotate(180,12.93578,13.429767)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke-width:1.00157"
+       id="rect2"
+       width="4.1181436"
+       height="13.637131"
+       x="14.109705"
+       y="9.5189877" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:1.00157"
+       id="path2-7"
+       d="m 15.87156,5.5085335 -6.1500404,0 -6.1500408,0 L 6.6464991,0.18244215 9.7215195,-5.1436493 12.79654,0.18244199 Z"
+       transform="rotate(90,10.176191,16.568785)" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:1.00157"
+       id="path2-2-0"
+       d="m 15.87156,5.5085335 -6.1500404,0 -6.1500408,0 L 6.6464991,0.18244215 9.7215195,-5.1436493 12.79654,0.18244199 Z"
+       transform="rotate(-90,15.527205,10.308428)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke-width:1.00157"
+       id="rect2-9"
+       width="4.1181436"
+       height="13.637131"
+       x="14.073778"
+       y="-22.559322"
+       transform="rotate(90)" />
+  </g>
+</svg>
