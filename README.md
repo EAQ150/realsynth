@@ -24,7 +24,7 @@ Realsynth is a project that aims to be a versatile vocal synthesizer, supporting
 - Fixed Pitch Shifting
 - More Responsive UI
 - Fixed Saving
-- Two Launch Voicebanks
+- Two Launch Voicebanks :D yay
 
 <strong>
 The update cycle goes as follows:
