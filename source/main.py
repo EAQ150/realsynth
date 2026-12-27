@@ -14,15 +14,56 @@ class SingerWidget(QWidget):
         self.index = 0
 
         self.setStyleSheet("""
-            border-bottom: 1px, #cccccc, solid;
+            border-bottom: 1px #cccccc solid;
+
+             QComboBox {
+                border: 0px;
+                background-color: #ffffff;
+                color: black;
+                padding-left: 0px;
+            }
+            QComboBox::drop-down {
+                border: none;
+            }
         """)
 
         self.setFixedSize(300, 130)
+        self.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
 
         self.horizontalLayout = QHBoxLayout(self)
+        self.horizontalLayout.setContentsMargins(0, 0, 0, 0)
+        self.horizontalLayout.setSpacing(0)
         self.singerPortrait = QLabel("No Singer Selected")
+        self.singerPortrait.setFixedSize(130, 130)
         self.horizontalLayout.addWidget(self.singerPortrait)
         self.horizontalLayout.setAlignment(self.singerPortrait, Qt.AlignmentFlag.AlignLeft)
+
+        self.verticalMenuWidget = QWidget()
+        self.horizontalLayout.addWidget(self.verticalMenuWidget)
+        self.verticalMenuLayout = QVBoxLayout(self.verticalMenuWidget)
+        self.verticalMenuLayout.setSpacing(0)
+        self.verticalMenuLayout.setContentsMargins(0, 0, 0, 0)
+        self.verticalMenuLayout.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
+
+        self.singerName = QLabel("test")
+        self.singerName.setFixedSize(170, 25)
+        self.verticalMenuLayout.addWidget(self.singerName)
+
+        self.methodSelect = QComboBox()
+        self.methodSelect.addItem("Additive")
+        self.methodSelect.setFrame(False)
+        self.methodSelect.setFixedSize(170, 25)
+        self.verticalMenuLayout.addWidget(self.methodSelect)
+
+        self.detonateButton = QPushButton("")
+        self.detonateButton.setIcon(style.standardIcon(QStyle.StandardPixmap.SP_TrashIcon))
+        self.detonateButton.setIconSize(QSize(24, 24))
+        self.detonateButton.setFixedSize(40, 40)
+        self.detonateButton.clicked.connect(lambda: removeTrack(self))
+        self.detonateButton.setStyleSheet("""
+            border: none;
+        """)
+        self.verticalMenuLayout.addWidget(self.detonateButton)
 #endregion
 
 #region variable declarations
@@ -35,7 +76,23 @@ tracks = []
 def addTrack():
     track = SingerWidget()
     tracks.append(track)
+    track.index = len(tracks) - 1
     singerSidebarLayout.insertWidget(singerSidebarLayout.count() - 1, track)
+    print(track.index)
+
+#never writing this again :(
+def removeTrack(track_or_index):
+    if isinstance(track_or_index, int):
+        if 0 <= track_or_index < len(tracks):
+            track = tracks.pop(track_or_index)
+            track.deleteLater()
+    elif track_or_index in tracks:
+        tracks.remove(track_or_index)
+        track_or_index.deleteLater()
+
+    for i, t in enumerate(tracks):
+        t.index = i
+
 #endregion
 
 app = QApplication(sys.argv)
@@ -187,6 +244,14 @@ singerSidebarLayout = QVBoxLayout(singerSidebarWidget)
 singerSidebarLayout.setContentsMargins(0, 0, 0, 0)
 singerSidebarLayout.setSpacing(0)
 
+addSingerButton = QPushButton("+")
+addSingerButton.setStyleSheet("""
+    font-size: 30px;
+""")
+addSingerButton.setFixedSize(300, 130)
+addSingerButton.clicked.connect(addTrack)
+singerSidebarLayout.addWidget(addSingerButton)
+
 mainHLayout.addWidget(singerSidebarWidget)
 mainHLayout.setAlignment(singerSidebarWidget, Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
 #endregion
@@ -198,6 +263,7 @@ partCanvas.setStyleSheet("background-color: #eeeeee; border: none;")
 mainHLayout.addWidget(partCanvas)
 #endregion
 
+addTrack()
 window.resize(1200, 750)
 window.show()
 
