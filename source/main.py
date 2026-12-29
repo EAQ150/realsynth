@@ -3,9 +3,15 @@ import sys
 from PyQt6.QtWidgets import *
 from PyQt6.QtCore import *
 from PyQt6.QtGui import *
+import vsim.additive
 
 #region class declarations
 class SingerWidget(QWidget):
+    
+    def setVolume(self, value):
+        self.volume = value
+        print("setVolume: " + str(self.volume))
+
     def __init__(self):
         super().__init__()
         self.singer = ""
@@ -55,6 +61,16 @@ class SingerWidget(QWidget):
         self.methodSelect.setFixedSize(170, 25)
         self.verticalMenuLayout.addWidget(self.methodSelect)
 
+        self.volumeControl = QSlider(Qt.Orientation.Horizontal)
+        self.volumeControl.setRange(0, 100)
+        self.volumeControl.setFixedWidth(170)
+        self.volumeControl.valueChanged.connect(self.setVolume)
+        self.verticalMenuLayout.addWidget(self.volumeControl)
+
+        self.buttonRowWidget = QWidget()
+        self.verticalMenuLayout.addWidget(self.buttonRowWidget)
+        self.buttonRowLayout = QHBoxLayout(self.buttonRowWidget)
+
         self.detonateButton = QPushButton("")
         self.detonateButton.setIcon(style.standardIcon(QStyle.StandardPixmap.SP_TrashIcon))
         self.detonateButton.setIconSize(QSize(24, 24))
@@ -63,7 +79,17 @@ class SingerWidget(QWidget):
         self.detonateButton.setStyleSheet("""
             border: none;
         """)
-        self.verticalMenuLayout.addWidget(self.detonateButton)
+        self.buttonRowLayout.addWidget(self.detonateButton)
+
+        self.muteToggleButton = QPushButton("M")
+        self.muteToggleButton.setStyleSheet("""
+            font-size: 16px;
+            color: #444444;
+            font-weight: bold;
+            border: none;
+        """)
+        self.muteToggleButton.setFixedSize(40, 40)
+        self.buttonRowLayout.addWidget(self.muteToggleButton)
 #endregion
 
 #region variable declarations
